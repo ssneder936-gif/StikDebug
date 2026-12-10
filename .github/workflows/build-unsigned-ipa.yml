@@ -10,8 +10,8 @@ env:
 
 jobs:
   build:
-    # UNVERIFIED: the README asks for Xcode 26 or newer
-    runs-on: macos-latest
+    # The StikDebug README requires Xcode 27 or later
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@v4
         with:
